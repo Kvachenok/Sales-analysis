@@ -1,0 +1,10 @@
+# Data exports
+*.tmp
+Thumbs.db
+
+# Power BI cache
+*.pbitmp
+*.tmp.pbix
+
+# Office temp files
+~$*
